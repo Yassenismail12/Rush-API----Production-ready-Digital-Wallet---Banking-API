@@ -1,4 +1,18 @@
-/.env.example
-/.venv
-/db.sqlite3
-/test_output.txt
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Django
+db.sqlite3
+staticfiles/
+
+# Misc
+test_output.txt
+.vercel
